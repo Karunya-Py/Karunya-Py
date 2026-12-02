@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Karunya Muddana">
+  <img src="assets/hero-lake.svg" width="100%" alt="Karunya Muddana">
 </p>
 
 <p align="center">
@@ -33,12 +33,14 @@ My first real client was a chemical manufacturer in Hyderabad. Their staff wante
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/Karunya-Py/agent-platform"><img src="assets/card-agent-platform.svg" width="100%" alt="Aerial view of a forest canopy"></a>
       <h3><a href="https://github.com/Karunya-Py/agent-platform">agent-platform</a></h3>
       An AI agent runtime in about 500 lines of plain Python: agent loop, tools, saved memory, custom graphs, multiple agents, and runs you can pause and resume. No framework and no API key. Models run locally through Ollama.
       <br><br>
       <sub>Python · Ollama</sub>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/Karunya-Py/protein-transformer-from-scratch"><img src="assets/card-protein.svg" width="100%" alt="Folded green hills"></a>
       <h3><a href="https://github.com/Karunya-Py/protein-transformer-from-scratch">protein-transformer-from-scratch</a></h3>
       A transformer encoder written from scratch in NumPy, to test whether its attention maps, trained only on protein sequences, recover which amino acids touch in 3D.
       <br><br>
@@ -82,4 +84,8 @@ Open to internships, freelance agent work and good open-source issues. Email get
 
 My previous GitHub account was suspended, so everything here is new.
 
-<sub><a href="https://unsplash.com/photos/CHNCGHKp-2k">Photograph by Nunzio Guerrera</a> on Unsplash.</sub>
+<br>
+
+<img src="assets/strip-shore.svg" width="100%" alt="Aerial view of waves meeting a beach">
+
+<sub>Photographs on Unsplash by <a href="https://unsplash.com/photos/CHNCGHKp-2k">Nunzio Guerrera</a>, <a href="https://unsplash.com/photos/owcJsiIK7UU">Kristaps Ungurs</a>, <a href="https://unsplash.com/photos/01_igFr7hd4">Qingbao Meng</a> and <a href="https://unsplash.com/photos/sLAk1guBG90">Shifaaz Shamoon</a>.</sub>
