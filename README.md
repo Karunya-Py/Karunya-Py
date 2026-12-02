@@ -88,4 +88,4 @@ My previous GitHub account was suspended, so everything here is new.
 
 <img src="assets/strip-shore.svg" width="100%" alt="Aerial view of waves meeting a beach">
 
-<sub>Photographs on Unsplash by <a href="https://unsplash.com/photos/CHNCGHKp-2k">Nunzio Guerrera</a>, <a href="https://unsplash.com/photos/sLAk1guBG90">Shifaaz Shamoon</a> and <a href="https://unsplash.com/photos/_-qY-XlCf9Zs4">Jonakoh</a>. Myoglobin from the <a href="https://www.rcsb.org/structure/2MGM">RCSB PDB (2MGM)</a>.</sub>
+<sub>Photographs on Unsplash by <a href="https://unsplash.com/photos/CHNCGHKp-2k">Nunzio Guerrera</a>, <a href="https://unsplash.com/photos/sLAk1guBG90">Shifaaz Shamoon</a> and <a href="https://unsplash.com/photos/qY-XlCf9Zs4">Jonakoh</a>. Myoglobin from the <a href="https://www.rcsb.org/structure/2MGM">RCSB PDB (2MGM)</a>.</sub>
