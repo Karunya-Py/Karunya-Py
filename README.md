@@ -33,14 +33,14 @@ My first real client was a chemical manufacturer in Hyderabad. Their staff wante
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Karunya-Py/agent-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-agent-platform-dark.svg"><img src="assets/card-agent-platform-light.svg" width="100%" alt="The agent loop: start, llm, check, then tools and back to llm, or stop"></picture></a>
+      <a href="https://github.com/Karunya-Py/agent-platform"><img src="assets/card-agent-platform-v3.svg" width="100%" alt="Glowing particles forming a wave"></a>
       <h3><a href="https://github.com/Karunya-Py/agent-platform">agent-platform</a></h3>
       An AI agent runtime in about 500 lines of plain Python: agent loop, tools, saved memory, custom graphs, multiple agents, and runs you can pause and resume. No framework and no API key. Models run locally through Ollama.
       <br><br>
       <sub>Python · Ollama</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Karunya-Py/protein-transformer-from-scratch"><img src="assets/card-protein-v2.svg" width="100%" alt="Myoglobin ribbon model over a field of glowing particles"></a>
+      <a href="https://github.com/Karunya-Py/protein-transformer-from-scratch"><img src="assets/card-protein-v3.svg" width="100%" alt="Myoglobin ribbon model in the sky between pine trees"></a>
       <h3><a href="https://github.com/Karunya-Py/protein-transformer-from-scratch">protein-transformer-from-scratch</a></h3>
       A transformer encoder written from scratch in NumPy, to test whether its attention maps, trained only on protein sequences, recover which amino acids touch in 3D.
       <br><br>
@@ -88,4 +88,4 @@ My previous GitHub account was suspended, so everything here is new.
 
 <img src="assets/strip-shore.svg" width="100%" alt="Aerial view of waves meeting a beach">
 
-<sub>Photographs on Unsplash by <a href="https://unsplash.com/photos/CHNCGHKp-2k">Nunzio Guerrera</a>, <a href="https://unsplash.com/photos/sLAk1guBG90">Shifaaz Shamoon</a> and <a href="https://unsplash.com/photos/qY-XlCf9Zs4">Jonakoh</a>. Myoglobin from the <a href="https://www.rcsb.org/structure/2MGM">RCSB PDB (2MGM)</a>.</sub>
+<sub>Photographs on Unsplash by <a href="https://unsplash.com/photos/CHNCGHKp-2k">Nunzio Guerrera</a>, <a href="https://unsplash.com/photos/sLAk1guBG90">Shifaaz Shamoon</a>, <a href="https://unsplash.com/photos/ul5T37gndx4">Martin Katler</a> and <a href="https://unsplash.com/photos/qY-XlCf9Zs4">Jonakoh</a>. Myoglobin from the <a href="https://www.rcsb.org/structure/2MGM">RCSB PDB (2MGM)</a>.</sub>
