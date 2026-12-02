@@ -1,54 +1,57 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Karunya Muddana. AI engineer, Hyderabad. Every answer carries its source.">
+  <img src="assets/hero.svg" width="100%" alt="Karunya Muddana">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/karunya-muddana/">LinkedIn</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:karunya.muddana@outlook.com">karunya.muddana@outlook.com</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  Open to internships &amp; freelance
+  AI engineer in Hyderabad. B.Tech CS (AI &amp; ML) at GITAM, freelancing since 2024.<br>
+  <a href="https://www.linkedin.com/in/karunya-muddana/">LinkedIn</a> &nbsp;/&nbsp; <a href="mailto:karunya.muddana@outlook.com">karunya.muddana@outlook.com</a>
 </p>
-
-<br>
-
-> [!NOTE]
-> **New account, same builder.** My previous GitHub account was suspended, so this profile starts from zero repositories. New projects are on the way.
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ch01-dark.svg">
-  <img src="assets/ch01-light.svg" width="100%" alt="01. About">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-about-dark.svg">
+  <img src="assets/h-about-light.svg" width="100%" alt="About">
 </picture>
 
-I'm a second-year CS (AI & ML) student who's been freelancing since 2024. I build AI systems for people who use them every day, not for demos.
+I build AI systems for people who use them every day, not for demos.
 
 My first real client was a chemical manufacturer in Hyderabad. Their staff wanted answers out of a pile of Excel files, so I built them an assistant that answers in plain English and **points to the exact cell behind every number**. They used it every working day until they moved to an ERP. That taught me how I like to build:
 
+- **Every answer carries its source.** If the model can't point to where a number came from, it shouldn't say it.
+- **A run should never die on a rate limit.** Providers fail; the agent shouldn't.
+- **Test before you trust.** Synthetic data with ground truth, not vibes.
+- **Agents get guardrails, not blind trust.**
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-projects-dark.svg">
+  <img src="assets/h-projects-light.svg" width="100%" alt="Projects">
+</picture>
+
 <table>
   <tr>
-    <td width="50%" valign="top"><sub>I.</sub><br><b>Every answer carries its source.</b><br>If the model can't point to where a number came from, it shouldn't say it.</td>
-    <td width="50%" valign="top"><sub>II.</sub><br><b>A run should never die on a rate limit.</b><br>Providers fail; the agent shouldn't.</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><sub>III.</sub><br><b>Test before you trust.</b><br>Synthetic data with ground truth, not vibes.</td>
-    <td width="50%" valign="top"><sub>IV.</sub><br><b>Agents get guardrails, not blind trust.</b></td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Karunya-Py/agent-platform">agent-platform</a></h3>
+      An AI agent runtime in about 500 lines of plain Python: agent loop, tools, saved memory, custom graphs, multiple agents, and runs you can pause and resume. No framework and no API key. Models run locally through Ollama.
+      <br><br>
+      <sub>Python · Ollama</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Karunya-Py/protein-transformer-from-scratch">protein-transformer-from-scratch</a></h3>
+      A transformer encoder written from scratch in NumPy, to test whether its attention maps, trained only on protein sequences, recover which amino acids touch in 3D.
+      <br><br>
+      <sub>NumPy · forward pass done, training next</sub>
+    </td>
   </tr>
 </table>
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ch02-dark.svg">
-  <img src="assets/ch02-light.svg" width="100%" alt="02. Work">
-</picture>
-
-<p align="center"><br><i>Starting fresh. New builds will land here one by one.</i><br><br></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ch03-dark.svg">
-  <img src="assets/ch03-light.svg" width="100%" alt="03. Open source">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-open-source-dark.svg">
+  <img src="assets/h-open-source-light.svg" width="100%" alt="Open source">
 </picture>
 
 | Project | Fix | Status |
@@ -61,27 +64,22 @@ My first real client was a chemical manufacturer in Hyderabad. Their staff wante
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ch04-dark.svg">
-  <img src="assets/ch04-light.svg" width="100%" alt="04. Toolkit">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-toolkit-dark.svg">
+  <img src="assets/h-toolkit-light.svg" width="100%" alt="Toolkit">
 </picture>
 
 | | |
 |---|---|
-| **AI & agents** | LLM agents · MCP (FastMCP) · LangGraph · RAG · embeddings & vector search · OCR · LLM evaluation · Ollama |
-| **ML** | PyTorch · scikit-learn · XGBoost · LightGBM · Pandas · NumPy |
-| **Backend** | FastAPI · Supabase · PostgreSQL · SQLite · Kuzu · Docker · Microsoft Graph |
-| **Frontend** | Vanilla JS · TypeScript · three.js |
+| **AI & agents** | LLM agents, MCP (FastMCP), LangGraph, RAG, embeddings and vector search, OCR, LLM evaluation, Ollama |
+| **ML** | PyTorch, scikit-learn, XGBoost, LightGBM, Pandas, NumPy |
+| **Backend** | FastAPI, Supabase, PostgreSQL, SQLite, Kuzu, Docker, Microsoft Graph |
+| **Frontend** | Vanilla JS, TypeScript, three.js |
 | **Competitive programming** | C++ |
 
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ch05-dark.svg">
-  <img src="assets/ch05-light.svg" width="100%" alt="05. Contact">
-</picture>
+Open to internships, freelance agent work and good open-source issues. Email gets the fastest reply: [karunya.muddana@outlook.com](mailto:karunya.muddana@outlook.com)
 
-<p align="center">
-  <a href="mailto:karunya.muddana@outlook.com"><img src="assets/footer.svg" width="100%" alt="Let's build something. Email karunya.muddana@outlook.com"></a>
-</p>
+My previous GitHub account was suspended, so everything here is new.
 
-<p align="center"><sub>Email gets the fastest reply. <a href="https://unsplash.com/photos/CHNCGHKp-2k">Photograph by Nunzio Guerrera</a> on Unsplash.</sub></p>
+<sub><a href="https://unsplash.com/photos/CHNCGHKp-2k">Photograph by Nunzio Guerrera</a> on Unsplash.</sub>
