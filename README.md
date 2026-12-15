@@ -76,7 +76,6 @@ My first real client was a chemical manufacturer in Hyderabad. Their staff wante
 | **ML** | PyTorch, scikit-learn, XGBoost, LightGBM, Pandas, NumPy |
 | **Backend** | FastAPI, Supabase, PostgreSQL, SQLite, Kuzu, Docker, Microsoft Graph |
 | **Frontend** | Vanilla JS, TypeScript, three.js |
-| **Competitive programming** | C++ |
 
 <br>
 
