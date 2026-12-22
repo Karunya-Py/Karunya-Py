@@ -1,91 +1,53 @@
-<p align="center">
-  <img src="assets/hero-lake.svg" width="100%" alt="Karunya Muddana">
-</p>
+Hi, I'm Karunya. I'm a second-year CS (AI & ML) student at GITAM in Hyderabad, and I freelance on the side, building AI agents and internal tools.
 
-<p align="center">
-  AI engineer in Hyderabad. B.Tech CS (AI &amp; ML) at GITAM, freelancing since 2024.<br>
-  <a href="https://www.linkedin.com/in/karunya-muddana/">LinkedIn</a> &nbsp;/&nbsp; <a href="mailto:karunya.muddana@outlook.com">karunya.muddana@outlook.com</a>
-</p>
+### Open source
 
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/h-about-dark.svg">
-  <img src="assets/h-about-light.svg" width="100%" alt="About">
-</picture>
-
-I build AI systems for people who use them every day, not for demos.
-
-My first real client was a chemical manufacturer in Hyderabad. Their staff wanted answers out of a pile of Excel files, so I built them an assistant that answers in plain English and **points to the exact cell behind every number**. They used it every working day until they moved to an ERP. That taught me how I like to build:
-
-- **Every answer carries its source.** If the model can't point to where a number came from, it shouldn't say it.
-- **A run should never die on a rate limit.** Providers fail; the agent shouldn't.
-- **Test before you trust.** Synthetic data with ground truth, not vibes.
-- **Agents get guardrails, not blind trust.**
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/h-projects-dark.svg">
-  <img src="assets/h-projects-light.svg" width="100%" alt="Projects">
-</picture>
+10 fixes merged in 7 projects:
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Karunya-Py/agent-platform"><img src="assets/card-agent-platform-v3.svg" width="100%" alt="Glowing particles forming a wave"></a>
-      <h3><a href="https://github.com/Karunya-Py/agent-platform">agent-platform</a></h3>
-      An AI agent runtime in about 500 lines of plain Python: agent loop, tools, saved memory, custom graphs, multiple agents, and runs you can pause and resume. No framework and no API key. Models run locally through Ollama.
-      <br><br>
-      <sub>Python · Ollama</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Karunya-Py/protein-transformer-from-scratch"><img src="assets/card-protein-v3.svg" width="100%" alt="Myoglobin ribbon model in the sky between pine trees"></a>
-      <h3><a href="https://github.com/Karunya-Py/protein-transformer-from-scratch">protein-transformer-from-scratch</a></h3>
-      A transformer encoder written from scratch in NumPy, to test whether its attention maps, trained only on protein sequences, recover which amino acids touch in 3D.
-      <br><br>
-      <sub>NumPy · forward pass done, training next</sub>
-    </td>
+    <td width="36"><img src="https://avatars.githubusercontent.com/u/8897583?s=80&v=4" width="36" alt=""></td>
+    <td><a href="https://github.com/pytest-dev/pytest"><b>pytest</b></a><br>Bad config values give a one-line error. <a href="https://github.com/pytest-dev/pytest/pull/15637"><img src="https://img.shields.io/github/pulls/detail/state/pytest-dev/pytest/15637?label=%2315637&style=flat-square" alt="#15637, merged" height="18"></a> <a href="https://github.com/pytest-dev/pytest/pull/15685">#15685</a></td>
+  </tr>
+  <tr>
+    <td width="36"><img src="https://avatars.githubusercontent.com/u/293421?s=80&v=4" width="36" alt=""></td>
+    <td><a href="https://github.com/metabrainz/picard"><b>MusicBrainz Picard</b></a><br>ID3 saves that crashed on bad LINK frames and some synced lyrics. <a href="https://github.com/metabrainz/picard/pull/3700"><img src="https://img.shields.io/github/pulls/detail/state/metabrainz/picard/3700?label=%233700&style=flat-square" alt="#3700, merged" height="18"></a> <a href="https://github.com/metabrainz/picard/pull/3707">#3707</a></td>
+  </tr>
+  <tr>
+    <td width="36"><img src="https://avatars.githubusercontent.com/u/230453?s=80&v=4" width="36" alt=""></td>
+    <td><a href="https://github.com/ipython/ipython"><b>IPython</b></a><br>WebP detection and sizes in <code>display.Image</code>. <a href="https://github.com/ipython/ipython/commit/82ced9331a24c89ed368fc1ed2436993ecf16d9a">82ced93</a></td>
+  </tr>
+  <tr>
+    <td width="36"><img src="https://avatars.githubusercontent.com/u/1091817?s=80&v=4" width="36" alt=""></td>
+    <td><a href="https://github.com/git-cola/git-cola"><b>git-cola</b></a><br>Stale ahead/behind counts, and a silent failure when opening a repo. <a href="https://github.com/git-cola/git-cola/pull/1675">#1675</a> <a href="https://github.com/git-cola/git-cola/commit/d98335f219178ff65b79bee460f8ef01a574e2b3">d98335f</a></td>
   </tr>
 </table>
 
-<br>
+Smaller ones in [coverage.py](https://github.com/coveragepy/coveragepy/pull/2452), [beets](https://github.com/beetbox/beets/pull/7274) and [ListenBrainz](https://github.com/metabrainz/listenbrainz-server/pull/4182).
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/h-open-source-dark.svg">
-  <img src="assets/h-open-source-light.svg" width="100%" alt="Open source">
-</picture>
+In review, the two big ones: moving lyrics and other companion files along with their song in Picard ([#3713](https://github.com/metabrainz/picard/pull/3713)), and API spec imports in DocsGPT ([#3479](https://github.com/arc53/DocsGPT/pull/3479)).
 
-| Project | Fix | Status |
-|---|---|---|
-| **IPython** | WebP detection and size parsing in `display.Image` | Merged |
-| **git-cola** | Report errors when opening a repository fails | Merged |
-| **icalendar** | `vUTCOffset.from_ical` misreading unsigned offsets | In review |
-| **scikit-learn** | `Bunch.copy` should return a `Bunch`, not a `dict` | In review |
+### Projects
 
-<br>
+**[spine](https://github.com/Karunya-Py/spine)** is an agent runtime in about 600 lines of Python. Frameworks hide the loop and I wanted to see every call the model makes, so I wrote my own. The repo has an invoice agent running on it, with local models through Ollama.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/h-toolkit-dark.svg">
-  <img src="assets/h-toolkit-light.svg" width="100%" alt="Toolkit">
-</picture>
+**[transformer-from-scratch](https://github.com/Karunya-Py/protein-transformer-from-scratch)** is a transformer in NumPy with the backward pass derived by hand. I trained it on 5,962 protein sequences on my laptop. It guesses 20.9% of hidden amino acids right; Meta's ESM-2 8M gets 29.5% on the same test. I started it to see if the attention maps find 3D contacts, and I haven't answered that yet.
 
-| | |
-|---|---|
-| **AI & agents** | LLM agents, MCP (FastMCP), LangGraph, RAG, embeddings and vector search, OCR, LLM evaluation, Ollama |
-| **ML** | PyTorch, scikit-learn, XGBoost, LightGBM, Pandas, NumPy |
-| **Backend** | FastAPI, Supabase, PostgreSQL, SQLite, Kuzu, Docker, Microsoft Graph |
-| **Frontend** | Vanilla JS, TypeScript, three.js |
-| **Competitive programming** | C++ |
+**[IC Manage](https://karunya-py.github.io/#/ic-manage)** runs inventory, members and events for the build club at my college. The code is private.
 
-<br>
+Right now I'm building a small database in Rust, mostly to learn Rust.
 
-Open to internships, freelance agent work and good open-source issues. Email gets the fastest reply: [karunya.muddana@outlook.com](mailto:karunya.muddana@outlook.com)
+### Stack
 
-My previous GitHub account was suspended, so everything here is new.
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" height="22">
+<img src="https://img.shields.io/badge/C-5C6BC0?style=flat-square&logo=c&logoColor=white" alt="C" height="22">
+<img src="https://img.shields.io/badge/Java-C74634?style=flat-square&logo=openjdk&logoColor=white" alt="Java" height="22">
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" height="22">
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" height="22">
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" height="22">
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" height="22">
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React" height="22">
 
-<br>
+### Contact
 
-<img src="assets/strip-shore.svg" width="100%" alt="Aerial view of waves meeting a beach">
-
-<sub>Photographs on Unsplash by <a href="https://unsplash.com/photos/CHNCGHKp-2k">Nunzio Guerrera</a>, <a href="https://unsplash.com/photos/sLAk1guBG90">Shifaaz Shamoon</a>, <a href="https://unsplash.com/photos/ul5T37gndx4">Martin Katler</a> and <a href="https://unsplash.com/photos/qY-XlCf9Zs4">Jonakoh</a>. Myoglobin from the <a href="https://www.rcsb.org/structure/2MGM">RCSB PDB (2MGM)</a>.</sub>
+karunya.muddana@outlook.com, [LinkedIn](https://www.linkedin.com/in/karunya-muddana/), [my site](https://karunya-py.github.io). I also make [maths videos](https://www.youtube.com/@KarunyaMuddana).
