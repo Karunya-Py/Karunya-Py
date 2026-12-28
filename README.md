@@ -2,7 +2,7 @@ Hi, I'm Karunya. I'm a second-year CS (AI & ML) student at GITAM in Hyderabad, a
 
 ### Open source
 
-10 fixes merged in 7 projects:
+13 fixes merged in 8 projects:
 
 <table>
   <tr>
@@ -11,7 +11,11 @@ Hi, I'm Karunya. I'm a second-year CS (AI & ML) student at GITAM in Hyderabad, a
   </tr>
   <tr>
     <td width="64"><img src="https://avatars.githubusercontent.com/u/293421?s=80&v=4" width="36" alt=""></td>
-    <td><a href="https://github.com/metabrainz/picard"><b>MusicBrainz Picard</b></a><br>ID3 saves that crashed on bad LINK frames and some synced lyrics. <a href="https://github.com/metabrainz/picard/pull/3700"><img src="https://img.shields.io/github/pulls/detail/state/metabrainz/picard/3700?label=%233700&style=flat-square" alt="#3700, merged" height="18"></a> <a href="https://github.com/metabrainz/picard/pull/3707">#3707</a></td>
+    <td><a href="https://github.com/metabrainz/picard"><b>MusicBrainz Picard</b></a><br>ID3 saves that crashed on bad LINK frames and some synced lyrics, a missing Delete shortcut, and clearer command-line help. <a href="https://github.com/metabrainz/picard/pull/3700"><img src="https://img.shields.io/github/pulls/detail/state/metabrainz/picard/3700?label=%233700&style=flat-square" alt="#3700, merged" height="18"></a> <a href="https://github.com/metabrainz/picard/pull/3707">#3707</a> <a href="https://github.com/metabrainz/picard/pull/3711">#3711</a> <a href="https://github.com/metabrainz/picard/pull/3727">#3727</a></td>
+  </tr>
+  <tr>
+    <td width="64"><img src="https://avatars.githubusercontent.com/u/103419759?s=80&v=4" width="36" alt=""></td>
+    <td><a href="https://github.com/arc53/DocsGPT"><b>DocsGPT</b></a><br>API spec imports that dropped form fields and shared parameters. <a href="https://github.com/arc53/DocsGPT/pull/3479">#3479</a></td>
   </tr>
   <tr>
     <td width="64"><img src="https://avatars.githubusercontent.com/u/230453?s=80&v=4" width="36" alt=""></td>
@@ -25,7 +29,7 @@ Hi, I'm Karunya. I'm a second-year CS (AI & ML) student at GITAM in Hyderabad, a
 
 Smaller ones in [coverage.py](https://github.com/coveragepy/coveragepy/pull/2452), [beets](https://github.com/beetbox/beets/pull/7274) and [ListenBrainz](https://github.com/metabrainz/listenbrainz-server/pull/4182).
 
-In review, the two big ones: moving lyrics and other companion files along with their song in Picard ([#3713](https://github.com/metabrainz/picard/pull/3713)), and API spec imports in DocsGPT ([#3479](https://github.com/arc53/DocsGPT/pull/3479)).
+In review, the big one: moving lyrics and other companion files along with their song in Picard ([#3713](https://github.com/metabrainz/picard/pull/3713)).
 
 ### Projects
 
